@@ -16,7 +16,3 @@ jobs:
         distribution: 'adopt'
     - name: Build with Maven
       run: mvn -B -e verify
-<<<<<<< HEAD
-=======
-
->>>>>>> 24234755d79298cedf701751b46688f6564a0b7a
