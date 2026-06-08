@@ -91,5 +91,3 @@ class TasksTest {
         assertFalse(task2.equals(task1));
     }
 }
-
-
